@@ -1,0 +1,25 @@
+# Root level dockerignore
+# Prevents unnecessary files from being sent to Docker build context
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+!DOCKER.md
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Scripts
+*.sh
+!docker-start.sh
+
+# Environment
+.env.example
